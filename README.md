@@ -43,3 +43,4 @@ Windows Server 2022
 
 ![6](https://github.com/user-attachments/assets/562b6eac-d9b9-4bc3-bd83-b83cf4fc3f80)
 
+🎉Congratulations! You have implementated a a security policy that prevents users from saving, copying, modifying, or deleting files on portable storage devices like USB drives, SD cards, or external hard drives!🎉
